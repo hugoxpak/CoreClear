@@ -5,12 +5,12 @@
 **Otimizador de Sistemas, Limpeza Inteligente e Monitoramento de Hardware em Tempo Real para Windows 10/11**  
 *All-in-One System Optimizer, Smart Cleaner & Real-Time Hardware Monitor for Windows 10/11*
 
-[![Versão](https://img.shields.io/badge/Version-1.2.1-38BDF8?style=for-the-badge)](../../releases)
+[![Versão](https://img.shields.io/badge/Version-1.2.5-38BDF8?style=for-the-badge)](../../releases)
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](../../releases)
 [![Tecnologia](https://img.shields.io/badge/.NET%209.0-Fluent%20Design%20Mica-818CF8?style=for-the-badge&logo=dotnet&logoColor=white)](../../releases)
 [![Licença](https://img.shields.io/badge/License-Proprietary%20Freeware-34D399?style=for-the-badge)](./LICENSE)
 
-Desenvolvido por / Developed by **[Hugo de O. Silva](https://instagram.com/hugo.xpak)** • **HSoft**
+Desenvolvido por / Developed by **[Hugo de O. Silva](https://instagram.com/hugo.xpack)** • **HSoft**
 
 🇧🇷 [Português](#-português) • 🇺🇸 [English](#-english) • [📥 Download (Releases)](../../releases/latest) • [📄 License](./LICENSE)
 
@@ -41,6 +41,7 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 - **Placa-Mãe & Chipset:** Fabricante, modelo, chipset, soquete, versão da BIOS e temperatura.
 - **Voltagens & Energia (ATX):** Leitura de `VCore`, `+12V`, `+5V` e `+3.3V` com validação comparativa da faixa ATX normal (±5%).
 - **Refrigeração & Ventoinhas (Multi-Fan):** Leitura individual de todas as saídas detectadas (`CPU Fan`, `GPU Fan`, `SYS_FAN 1/2/3...`), permitindo personalizar rótulos para controladoras (ex.: *Controladora • 8x Fans*).
+- **Painéis Expansíveis & Animações Fluidas:** Cada card de hardware conta com botão **Mais detalhes** expansível com animação suave, espaçamento uniforme e transições fluidas entre páginas e redimensionamentos.
 
 ### 2. 🧠 Otimizador de Memória RAM
 - Mapeamento completo de **todos os processos ativos** no sistema (inclusive serviços em segundo plano) com uso de RAM, pico de memória, PID e threads.
@@ -69,7 +70,7 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 - Analisa dispositivos do sistema com verificação oficial via **Windows Update / WHQL**, com opção de criar **Ponto de Restauração** antes de atualizar.
 
 ### 9. 🗑️ Desinstalador de Apps & Caçador de Sobras
-- Lista aplicativos Win32 clássicos e Microsoft Store (UWP/MSIX) com **ícones originais** e tamanho em disco.
+- Lista aplicativos Win32 clássicos e Microsoft Store (UWP/MSIX) com **ícones originais**, tamanho em disco, **ordenação alfabética automática** e botões de classificação rápida (**A–Z / Z–A** e **Maior ↔ Menor**).
 - Após desinstalar, realiza varredura profunda em `AppData` e no Registro para eliminar pastas e chaves residuais (*leftovers*).
 
 ### 10. ⚙️ Configurações, 15 Idiomas & Auto-Update
@@ -80,7 +81,7 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 ## 📥 Download e Instalação (PT-BR)
 
 1. Acesse a página oficial de **[Releases](../../releases/latest)** deste repositório.
-2. Baixe o instalador **`CoreClear_Setup_v1.2.1.exe`**.
+2. Baixe o instalador **`CoreClear_Setup_v1.2.5.exe`**.
 3. Execute o instalador e siga o assistente *(o runtime necessário já vai embutido no instalador — não requer instalação prévia do .NET)*.
 
 ### Requisitos do Sistema
@@ -116,6 +117,7 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 - **Motherboard & Chipset:** Manufacturer, model, chipset, socket, BIOS version, and temperature.
 - **Voltages & Power (ATX):** Live `VCore`, `+12V`, `+5V`, and `+3.3V` readings with ATX normal-range validation (±5%).
 - **Cooling & Fans (Multi-Fan):** Individual readings for all detected fan headers (`CPU Fan`, `GPU Fan`, `SYS_FAN 1/2/3...`), including custom labels for fan hubs/controllers (e.g., *Controller • 8x Fans*).
+- **Expandable Panels & Smooth Animations:** Every hardware card includes an animated **More details** expandable panel, uniform spacing, and fluid Fluent transitions across pages and window resizes.
 
 ### 2. 🧠 Advanced RAM Optimizer
 - Maps **all active processes** (including background services) with live RAM usage, peak memory, PID, and thread count.
@@ -144,7 +146,7 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 - Scans system devices using official **Windows Update / WHQL** certification with optional **System Restore Point** creation.
 
 ### 9. 🗑️ App Uninstaller & Leftover Hunter
-- Lists classic Win32 and Microsoft Store (UWP/MSIX) apps with **original icons** and disk footprint.
+- Lists classic Win32 and Microsoft Store (UWP/MSIX) apps with **original icons**, disk footprint, **automatic alphabetical sorting**, and quick sort buttons (**A–Z / Z–A** and **Largest ↔ Smallest**).
 - Performs a deep scan of `AppData` and Registry after uninstallation to eliminate leftover files and keys.
 
 ### 10. ⚙️ Settings, 15 Languages & Auto-Update
@@ -155,7 +157,7 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 ## 📥 Download & Installation (EN)
 
 1. Visit the official **[Releases](../../releases/latest)** page of this repository.
-2. Download **`CoreClear_Setup_v1.2.1.exe`**.
+2. Download **`CoreClear_Setup_v1.2.5.exe`**.
 3. Run the installer and follow the setup wizard *(the required .NET runtime is bundled — no separate installation needed)*.
 
 ### System Requirements
@@ -171,7 +173,7 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 
 - **Author / Criador:** Hugo de O. Silva
 - **Company / Empresa:** **HSoft**
-- **Instagram:** [@hugo.xpak](https://instagram.com/hugo.xpak)
+- **Instagram:** [@hugo.xpack](https://instagram.com/hugo.xpack)
 
 ---
 
