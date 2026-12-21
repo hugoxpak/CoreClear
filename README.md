@@ -4,12 +4,12 @@
 
 **Otimizador de Sistemas, Limpeza Inteligente e Monitoramento de Hardware em Tempo Real para Windows 10/11**
 
-[![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.2.0-38BDF8?style=for-the-badge)](../../releases)
+[![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.2.1-38BDF8?style=for-the-badge)](../../releases)
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](../../releases)
 [![Tecnologia](https://img.shields.io/badge/.NET%209.0-Fluent%20Design%20Mica-818CF8?style=for-the-badge&logo=dotnet&logoColor=white)](../../releases)
 [![Licença](https://img.shields.io/badge/Licen%C3%A7a-Freeware%20Propriet%C3%A1rio-34D399?style=for-the-badge)](./LICENSE)
 
-Desenvolvido por **[Hugo de O. Silva](https://instagram.com/hugo.xpak)** • **HSoft**
+Desenvolvido por **[Hugo de O. Silva](https://instagram.com/hugo.xpack)** • **HSoft**
 
 [📥 Baixar Última Versão (Releases)](../../releases/latest) • [✨ Recursos](#-principais-módulos) • [🛡️ Privacidade](#️-privacidade-e-segurança) • [📄 Licença](#-licença-e-direitos-autorais)
 
@@ -77,7 +77,7 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 ## 📥 Download e Instalação
 
 1. Acesse a página oficial de **[Releases](../../releases/latest)** deste repositório.
-2. Baixe o instalador **`CoreClear_Setup_vX.X.X.exe`**.
+2. Baixe o instalador **`CoreClear_Setup_v1.2.1.exe`**.
 3. Execute o instalador e siga o assistente *(o runtime necessário já vai embutido no instalador — não requer instalação prévia do .NET)*.
 
 ### Requisitos do Sistema
@@ -100,7 +100,7 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 
 - **Criador:** Hugo de O. Silva
 - **Empresa:** **HSoft**
-- **Instagram:** [@hugo.xpak](https://instagram.com/hugo.xpak)
+- **Instagram:** [@hugo.xpack](https://instagram.com/hugo.xpack)
 
 ---
 
