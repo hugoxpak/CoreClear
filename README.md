@@ -10,7 +10,7 @@
 [![Tecnologia](https://img.shields.io/badge/.NET%209.0-Fluent%20Design%20Mica-818CF8?style=for-the-badge&logo=dotnet&logoColor=white)](../../releases)
 [![Licença](https://img.shields.io/badge/License-Proprietary%20Freeware-34D399?style=for-the-badge)](./LICENSE)
 
-Desenvolvido por / Developed by **[Hugo de O. Silva](https://instagram.com/hugo.xpack)** • **HSoft**
+Desenvolvido por / Developed by **[Hugo de O. Silva](https://instagram.com/hugo.xpak)** • **HSoft**
 
 🇧🇷 [Português](#-português) • 🇺🇸 [English](#-english) • [📥 Download (Releases)](../../releases/latest) • [📄 License](./LICENSE)
 
@@ -171,7 +171,7 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 
 - **Author / Criador:** Hugo de O. Silva
 - **Company / Empresa:** **HSoft**
-- **Instagram:** [@hugo.xpack](https://instagram.com/hugo.xpack)
+- **Instagram:** [@hugo.xpak](https://instagram.com/hugo.xpak)
 
 ---
 
