@@ -9,7 +9,7 @@
 [![Tecnologia](https://img.shields.io/badge/.NET%209.0-Fluent%20Design%20Mica-818CF8?style=for-the-badge&logo=dotnet&logoColor=white)](../../releases)
 [![Licença](https://img.shields.io/badge/Licen%C3%A7a-Freeware%20Propriet%C3%A1rio-34D399?style=for-the-badge)](./LICENSE)
 
-Desenvolvido por **[Hugo de O. Silva](https://instagram.com/hugo.xpack)** • **HSoft**
+Desenvolvido por **[Hugo de O. Silva](https://instagram.com/hugo.xpak)** • **HSoft**
 
 [📥 Baixar Última Versão (Releases)](../../releases/latest) • [✨ Recursos](#-principais-módulos) • [🛡️ Privacidade](#️-privacidade-e-segurança) • [📄 Licença](#-licença-e-direitos-autorais)
 
@@ -100,7 +100,7 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 
 - **Criador:** Hugo de O. Silva
 - **Empresa:** **HSoft**
-- **Instagram:** [@hugo.xpack](https://instagram.com/hugo.xpack)
+- **Instagram:** [@hugo.xpak](https://instagram.com/hugo.xpak)
 
 ---
 
