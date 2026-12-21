@@ -2,20 +2,23 @@
 
 # ⚡ CoreClear — Systems Booster
 
-**Otimizador de Sistemas, Limpeza Inteligente e Monitoramento de Hardware em Tempo Real para Windows 10/11**
+**Otimizador de Sistemas, Limpeza Inteligente e Monitoramento de Hardware em Tempo Real para Windows 10/11**  
+*All-in-One System Optimizer, Smart Cleaner & Real-Time Hardware Monitor for Windows 10/11*
 
-[![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.2.1-38BDF8?style=for-the-badge)](../../releases)
+[![Versão](https://img.shields.io/badge/Version-1.2.1-38BDF8?style=for-the-badge)](../../releases)
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](../../releases)
 [![Tecnologia](https://img.shields.io/badge/.NET%209.0-Fluent%20Design%20Mica-818CF8?style=for-the-badge&logo=dotnet&logoColor=white)](../../releases)
-[![Licença](https://img.shields.io/badge/Licen%C3%A7a-Freeware%20Propriet%C3%A1rio-34D399?style=for-the-badge)](./LICENSE)
+[![Licença](https://img.shields.io/badge/License-Proprietary%20Freeware-34D399?style=for-the-badge)](./LICENSE)
 
-Desenvolvido por **[Hugo de O. Silva](https://instagram.com/hugo.xpack)** • **HSoft**
+Desenvolvido por / Developed by **[Hugo de O. Silva](https://instagram.com/hugo.xpack)** • **HSoft**
 
-[📥 Baixar Última Versão (Releases)](../../releases/latest) • [✨ Recursos](#-principais-módulos) • [🛡️ Privacidade](#️-privacidade-e-segurança) • [📄 Licença](#-licença-e-direitos-autorais)
+🇧🇷 [Português](#-português) • 🇺🇸 [English](#-english) • [📥 Download (Releases)](../../releases/latest) • [📄 License](./LICENSE)
 
 </div>
 
 ---
+
+# 🇧🇷 Português
 
 ## 🎯 Objetivo & Identidade Visual
 
@@ -74,7 +77,7 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 
 ---
 
-## 📥 Download e Instalação
+## 📥 Download e Instalação (PT-BR)
 
 1. Acesse a página oficial de **[Releases](../../releases/latest)** deste repositório.
 2. Baixe o instalador **`CoreClear_Setup_v1.2.1.exe`**.
@@ -88,31 +91,100 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 > Como o **CoreClear** ainda não possui assinatura digital comercial e acessa recursos avançados de sistema (memória RAM, registro e sensores de hardware), alguns antivírus podem exibir um aviso preventivo (falso positivo) na primeira execução. Basta adicionar a pasta de instalação às exceções caso necessário.
 
 ---
+---
 
-## 🛡️ Privacidade e Segurança
+# 🇺🇸 English
 
-- **Zero Coleta de Dados:** Todo o processamento ocorre localmente na sua máquina.
-- **Atualizações Transparentes:** O sistema de Auto-Update consulta apenas as releases públicas oficiais deste repositório no GitHub.
+## 🎯 Purpose & Visual Identity
+
+**CoreClear** was built to combine **deep Windows maintenance**, **performance optimization**, and **real-time hardware telemetry** in a single lightweight, secure application crafted with native **Windows 11 Fluent Design (Mica)**.
+
+- **100% Local & Private:** Zero data collection, no ads, no external telemetry, and no intrusive background processes.
+- **Modern Visual Identity:** Responsive card-based interface with themed module badges, **Dark & Light Mode** toggle, **15 languages**, and smooth animations.
+- **Safety First:** Automatic `.reg` backups before modifying the Registry, automatic Restore Points for drivers, and safe Recycle Bin deletion for files.
 
 ---
 
-## 👤 Autor & Contato
+## ✨ Key Modules
 
-- **Criador:** Hugo de O. Silva
-- **Empresa:** **HSoft**
+### 1. 🖥️ Dashboard — Real-Time Hardware Monitoring Center
+Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and **S.M.A.R.T.**:
+- **Processor (CPU):** Model, architecture (`x64`/`x86`/`ARM64`), socket, cores/threads, live clock, usage (%), and temperature.
+- **Memory (RAM):** Manufacturer, part number, type & channel (`Single` / `Dual-Channel`), used slots, frequency, and live usage.
+- **Graphics (GPU):** Model, VRAM, resolution/refresh rate, core/memory clocks, temperature, usage (%), and driver version.
+- **Storage (Multi-Disk):** Displays **all connected SSDs, NVMe, and HDDs** with S.M.A.R.T. health, temperature, drive letters, and free/total capacity.
+- **Motherboard & Chipset:** Manufacturer, model, chipset, socket, BIOS version, and temperature.
+- **Voltages & Power (ATX):** Live `VCore`, `+12V`, `+5V`, and `+3.3V` readings with ATX normal-range validation (±5%).
+- **Cooling & Fans (Multi-Fan):** Individual readings for all detected fan headers (`CPU Fan`, `GPU Fan`, `SYS_FAN 1/2/3...`), including custom labels for fan hubs/controllers (e.g., *Controller • 8x Fans*).
+
+### 2. 🧠 Advanced RAM Optimizer
+- Maps **all active processes** (including background services) with live RAM usage, peak memory, PID, and thread count.
+- One-click idle memory release per process or system-wide optimization.
+
+### 3. 🚀 Startup Manager
+- Lists Registry (`Run`) and Startup Folder entries with **original app icons** and **Boot Impact** rating (*High*, *Medium*, *Low*).
+- Enables or disables startup items via official Windows `StartupApproved` control without deleting entries — reversible at any time.
+
+### 4. 🧹 Advanced System Cleaner
+- Safely cleans `%TEMP%`, `Windows Temp`, browser caches (**Chrome, Edge, Firefox, Brave**), Recycle Bin, Crash Dumps, and Windows Update cache.
+- Expandable per-category report, quick actions, and animated progress window showing total space freed.
+
+### 5. 📦 Stale Files Detector & Downloads Manager
+- Detects large forgotten files (`.iso`, `.zip`, `.rar`, `.exe`, installers) unused for **+15, +30, +60, or +90 days** on Desktop and Downloads.
+- Safely moves selected files to the Windows Recycle Bin.
+
+### 6. 🔧 Safe Registry Fixer
+- Scans invalid startup keys, orphaned uninstallers, and missing shared DLLs.
+- Automatically creates a timestamped **`.reg` backup** before applying any fix.
+
+### 7. 🔄 Software Updater (`winget` + Microsoft Store)
+- Detects outdated apps and upgrades them in a modern floating 4-step progress window with an optional expandable console.
+
+### 8. 🔌 Driver Updater
+- Scans system devices using official **Windows Update / WHQL** certification with optional **System Restore Point** creation.
+
+### 9. 🗑️ App Uninstaller & Leftover Hunter
+- Lists classic Win32 and Microsoft Store (UWP/MSIX) apps with **original icons** and disk footprint.
+- Performs a deep scan of `AppData` and Registry after uninstallation to eliminate leftover files and keys.
+
+### 10. ⚙️ Settings, 15 Languages & Auto-Update
+- Dynamic **15-language** switcher, **Dark / Light Theme**, quick root/backup folder access, **Privacy Terms**, and built-in **Auto-Update via GitHub Releases**.
+
+---
+
+## 📥 Download & Installation (EN)
+
+1. Visit the official **[Releases](../../releases/latest)** page of this repository.
+2. Download **`CoreClear_Setup_v1.2.1.exe`**.
+3. Run the installer and follow the setup wizard *(the required .NET runtime is bundled — no separate installation needed)*.
+
+### System Requirements
+- **Operating System:** Windows 10 or Windows 11 (64-bit)
+- **Architecture:** `x64`
+
+> [!NOTE]
+> Because **CoreClear** does not yet have a commercial code-signing certificate and accesses low-level system resources (RAM, Registry, and hardware sensors), some antivirus programs may trigger a false-positive warning on first launch. If needed, add the installation folder to your exclusions.
+
+---
+
+## 👤 Author & Contact / Autor & Contato
+
+- **Author / Criador:** Hugo de O. Silva
+- **Company / Empresa:** **HSoft**
 - **Instagram:** [@hugo.xpack](https://instagram.com/hugo.xpack)
 
 ---
 
-## 📄 Licença e Direitos Autorais
+## 📄 License & Copyright / Licença & Direitos Autorais
 
-Este software é distribuído sob a licença **Freeware Proprietário — Todos os Direitos Reservados**.
+Distributed under a **Proprietary Freeware License — All Rights Reserved**.  
+*Distribuído sob licença **Freeware Proprietário — Todos os Direitos Reservados**.*
 
-- ✅ **Permitido:** Baixar, instalar e utilizar gratuitamente para uso pessoal ou profissional.
-- ❌ **Proibido:** Copiar, modificar, editar, descompilar, fazer engenharia reversa ou redistribuir versões modificadas sem autorização expressa do autor.
+- ✅ **Allowed / Permitido:** Free download, installation, and personal or business use.
+- ❌ **Prohibited / Proibido:** Copying, modifying, editing, decompiling, reverse engineering, or redistributing modified versions without explicit permission from the author.
 
-Leia os termos completos no arquivo **[LICENSE](./LICENSE)**.
+Read the full terms in **[LICENSE](./LICENSE)**.
 
 <div align="center">
-  <sub>© 2026 Hugo de O. Silva (HSoft). Todos os direitos reservados.</sub>
+  <sub>© 2026 Hugo de O. Silva (HSoft). All rights reserved / Todos os direitos reservados.</sub>
 </div>
