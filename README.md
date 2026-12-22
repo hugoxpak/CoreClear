@@ -5,12 +5,12 @@
 **Otimizador de Sistemas, Limpeza Inteligente e Monitoramento de Hardware em Tempo Real para Windows 10/11**  
 *All-in-One System Optimizer, Smart Cleaner & Real-Time Hardware Monitor for Windows 10/11*
 
-[![Versão](https://img.shields.io/badge/Version-1.2.5-38BDF8?style=for-the-badge)](../../releases)
+[![Versão](https://img.shields.io/badge/Version-1.4.0-38BDF8?style=for-the-badge)](../../releases)
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](../../releases)
 [![Tecnologia](https://img.shields.io/badge/.NET%209.0-Fluent%20Design%20Mica-818CF8?style=for-the-badge&logo=dotnet&logoColor=white)](../../releases)
 [![Licença](https://img.shields.io/badge/License-Proprietary%20Freeware-34D399?style=for-the-badge)](./LICENSE)
 
-Desenvolvido por / Developed by **[Hugo de O. Silva](https://instagram.com/hugo.xpack)** • **HSoft**
+Desenvolvido por / Developed by **[Hugo de O. Silva](https://instagram.com/hugo.xpak)** • **HSoft**
 
 🇧🇷 [Português](#-português) • 🇺🇸 [English](#-english) • [📥 Download (Releases)](../../releases/latest) • [📄 License](./LICENSE)
 
@@ -66,8 +66,10 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 ### 7. 🔄 Atualizador de Softwares (`winget` + Microsoft Store)
 - Detecta programas desatualizados e executa atualizações em janela flutuante moderna com barra de progresso em 4 etapas e console expansível opcional.
 
-### 8. 🔌 Atualizador de Drivers
-- Analisa dispositivos do sistema com verificação oficial via **Windows Update / WHQL**, com opção de criar **Ponto de Restauração** antes de atualizar.
+### 8. 🔌 Atualizador de Drivers (Motor Duplo WHQL)
+- Busca inteligente por **Hardware ID** combinando **Windows Update Agent** e **Microsoft Update Catalog** online para localizar sempre as versões WHQL mais recentes.
+- Download real de pacotes `.cab` para pasta local acessível (**Downloads**), validação de assinatura Authenticode, extração automática e instalação via **`pnputil.exe`**, com opção de **Ponto de Restauração**.
+- Filtro automático que oculta drivers já atualizados/mesma versão e dois botões dedicados: **Novas Atualizações** e **Drivers Instalados** (com ações de **Reverter** para versão anterior, **Desinstalar** e reiniciar pelo próprio app).
 
 ### 9. 🗑️ Desinstalador de Apps & Caçador de Sobras
 - Lista aplicativos Win32 clássicos e Microsoft Store (UWP/MSIX) com **ícones originais**, tamanho em disco, **ordenação alfabética automática** e botões de classificação rápida (**A–Z / Z–A** e **Maior ↔ Menor**).
@@ -78,10 +80,22 @@ Monitoramento em tempo real (com sensores **LibreHardwareMonitor**, **WMI**, **A
 
 ---
 
+## 📋 Histórico de Versões (Resumo)
+
+Veja as mudanças principais de cada versão. Para a lista completa de correções, detalhes técnicos e hashes SHA-256, acesse a página de **[Releases](../../releases)**.
+
+| Versão | Resumo das Mudanças | Detalhes |
+| :--- | :--- | :--- |
+| **`v1.4.0`** | **Novo Motor de Drivers:** busca dupla por Hardware ID (`Windows Update` + `Microsoft Update Catalog WHQL`), download real `.cab` + instalação via `pnputil.exe`, correção do deadlock de extração e script WUA UTF-8, filtro de versões já instaladas, botões **Novas Atualizações / Drivers Instalados**, **Reverter / Desinstalar driver** e reinício pelo app. | [Ver Release](../../releases/tag/v1.4.0) |
+| **`v1.2.5`** | **Painel, Animações & Desinstalador:** cards de hardware expansíveis (**Mais detalhes**), espaçamento uniforme, limpeza de dados de RAM/JEDEC, animações Fluent fluidas entre páginas e cards, ordenação alfabética automática + botões **A–Z / Tamanho** no Desinstalador e correção de sobreposição em todas as janelas pop-up e confirmações. | [Ver Release](../../releases/tag/v1.2.5) |
+| **`v1.2.1`** | **Lançamento Inicial Público:** central de monitoramento em tempo real (`LibreHardwareMonitor`, WMI, S.M.A.R.T., multi-disco, ATX e multi-fan), Otimizador de RAM, Gerenciador de Inicialização, Limpeza de Sistema, Arquivos Parados, Reparador de Registro seguro, Atualizador de Softwares/Drivers, Desinstalador com Caçador de Sobras, 15 idiomas e Auto-Update via GitHub Releases. | [Ver Release](../../releases/tag/v1.2.1) |
+
+---
+
 ## 📥 Download e Instalação (PT-BR)
 
 1. Acesse a página oficial de **[Releases](../../releases/latest)** deste repositório.
-2. Baixe o instalador **`CoreClear_Setup_v1.2.5.exe`**.
+2. Baixe o instalador **`CoreClear_Setup_v1.4.0.exe`**.
 3. Execute o instalador e siga o assistente *(o runtime necessário já vai embutido no instalador — não requer instalação prévia do .NET)*.
 
 ### Requisitos do Sistema
@@ -142,8 +156,10 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 ### 7. 🔄 Software Updater (`winget` + Microsoft Store)
 - Detects outdated apps and upgrades them in a modern floating 4-step progress window with an optional expandable console.
 
-### 8. 🔌 Driver Updater
-- Scans system devices using official **Windows Update / WHQL** certification with optional **System Restore Point** creation.
+### 8. 🔌 Driver Updater (Dual WHQL Engine)
+- Smart **Hardware ID** matching combining **Windows Update Agent** and the online **Microsoft Update Catalog** to always find the newest WHQL-compatible drivers.
+- Real `.cab` package downloading to an accessible local folder (**Downloads**), Authenticode signature check, extraction, and **`pnputil.exe`** installation with optional **System Restore Point**.
+- Automatically filters out already-installed/same-version packages and features dedicated **Novas Atualizações / Drivers Instalados** mode buttons, with **Rollback**, **Uninstall**, and in-app restart support.
 
 ### 9. 🗑️ App Uninstaller & Leftover Hunter
 - Lists classic Win32 and Microsoft Store (UWP/MSIX) apps with **original icons**, disk footprint, **automatic alphabetical sorting**, and quick sort buttons (**A–Z / Z–A** and **Largest ↔ Smallest**).
@@ -154,10 +170,22 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 
 ---
 
+## 📋 Version History (Summary)
+
+Key highlights per release. For complete release notes, technical details, and SHA-256 checksums, visit the **[Releases](../../releases)** page.
+
+| Version | Highlights | Details |
+| :--- | :--- | :--- |
+| **`v1.4.0`** | **New Driver Engine:** dual Hardware ID lookup (`Windows Update` + `Microsoft Update Catalog WHQL`), real `.cab` download + `pnputil.exe` install, fixed `expand.exe` extraction deadlock & WUA UTF-8 script, already-installed filter, dedicated **Updates / Installed Drivers** buttons, **Rollback / Uninstall driver**, and in-app restart prompt. | [View Release](../../releases/tag/v1.4.0) |
+| **`v1.2.5`** | **Dashboard, Animations & Uninstaller:** expandable hardware cards (**More details**), uniform card spacing, cleaner RAM/JEDEC labels, smooth Fluent page/card transitions, automatic alphabetical sorting + **A–Z / Size** sort buttons in App Uninstaller, and layout fixes across all popups and confirmation dialogs. | [View Release](../../releases/tag/v1.2.5) |
+| **`v1.2.1`** | **Initial Public Release:** real-time hardware monitoring dashboard (`LibreHardwareMonitor`, WMI, S.M.A.R.T., multi-disk, ATX & multi-fan), RAM Optimizer, Startup Manager, System Cleaner, Stale Files Detector, safe Registry Fixer, Software/Driver Updaters, App Uninstaller & Leftover Hunter, 15 languages, and GitHub Auto-Update. | [View Release](../../releases/tag/v1.2.1) |
+
+---
+
 ## 📥 Download & Installation (EN)
 
 1. Visit the official **[Releases](../../releases/latest)** page of this repository.
-2. Download **`CoreClear_Setup_v1.2.5.exe`**.
+2. Download **`CoreClear_Setup_v1.4.0.exe`**.
 3. Run the installer and follow the setup wizard *(the required .NET runtime is bundled — no separate installation needed)*.
 
 ### System Requirements
@@ -173,7 +201,7 @@ Real-time telemetry powered by **LibreHardwareMonitor**, **WMI**, **ACPI**, and 
 
 - **Author / Criador:** Hugo de O. Silva
 - **Company / Empresa:** **HSoft**
-- **Instagram:** [@hugo.xpack](https://instagram.com/hugo.xpack)
+- **Instagram:** [@hugo.xpak](https://instagram.com/hugo.xpak)
 
 ---
 
